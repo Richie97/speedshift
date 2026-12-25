@@ -32,6 +32,14 @@ const apps = [
     summary: 'Watch, approve and steer your AI coding agents from your iPhone.',
     platforms: 'iPhone',
   },
+  {
+    name: 'Chimeburst',
+    href: '/chimeburst',
+    icon: '/apps/chimeburst/icon.png',
+    iconShape: 'rounded',
+    summary: 'A one-thumb game about multiplying beads until the ring bursts.',
+    platforms: 'iPhone',
+  },
 ] as const;
 
 const Apps: React.FC = () => {
@@ -41,14 +49,14 @@ const Apps: React.FC = () => {
         <title>Apps | Speedshift</title>
         <meta
           name="description"
-          content="Apps from Speedshift: Track Evolution, Orbit Rings and Shepherdr."
+          content="Apps from Speedshift: Track Evolution, Orbit Rings, Shepherdr and Chimeburst."
         />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta property="og:type" content="website" />
         <meta property="og:title" content="Apps | Speedshift" />
         <meta
           property="og:description"
-          content="Apps from Speedshift: Track Evolution, Orbit Rings and Shepherdr."
+          content="Apps from Speedshift: Track Evolution, Orbit Rings, Shepherdr and Chimeburst."
         />
         <link rel="canonical" href="https://speedshift.io/apps" />
         <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
